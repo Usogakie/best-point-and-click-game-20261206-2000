@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Last Lightkeeper — a point-and-click tale</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1226;
+    min-height: 100vh;
+  }
+  body {
+    display: grid;
+    place-items: center;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    background: #1b2340;
+    cursor: default;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="The Last Lightkeeper, a point and click game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
